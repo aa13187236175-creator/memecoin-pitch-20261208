@@ -8,16 +8,18 @@ holding the entry line for the bounty.
 import os
 import pathlib
 
-# The entry itself, kept as a list of clauses so the sentence stays
-# readable in the source while the output is a single line.
-PARTS = [
-    "$RENTDUE: a memecoin backed 1:1 by your landlord's patience. It moons on the 1st of the month, then dumps when the rent clears — utility is fear.",
-]
+# The entry itself: one plain string, so the output line is exactly
+# what was written — no joining, no surprises.
+ENTRY_LINE = (
+    "$GROCERY: the memecoin pegged to egg prices — it pumps every time you "
+    "check out, dumps when the receipt prints, and its whitepaper is just "
+    "a shopping list."
+)
 
 
 def build_line():
-    """Join the clauses into the single output line."""
-    return " ".join(part.strip() for part in PARTS)
+    """Return the single output line, trimmed of stray whitespace."""
+    return ENTRY_LINE.strip()
 
 
 def write_entry():
