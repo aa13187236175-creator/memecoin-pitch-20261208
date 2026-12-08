@@ -12,8 +12,8 @@ import pathlib
 # what was written — no joining, no surprises.
 ENTRY_LINE = (
     "$GROCERY: the memecoin pegged to egg prices — it pumps every time you "
-    "check out, dumps when the receipt prints, and its whitepaper is just "
-    "a shopping list."
+    "check out, dumps at the receipt, and its entire whitepaper is "
+    "just a shopping list."
 )
 
 
